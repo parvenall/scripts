@@ -61,7 +61,7 @@ apt install -yq \
     openssl \
     uuid-runtime \
     dnsutils \
-    unattended-upgrades \
+    ended-upgrades \
     apt-listchanges \
     git \
     firewalld
@@ -80,8 +80,6 @@ apt install -yq \
     docker-compose-plugin
 
 apt -y autoremove
-
-DEBIAN_FRONTEND=noninteractive dpkg-reconfigure --priority=low unattended-upgrades
 
 echo "updating db for plocate..."
 updatedb
