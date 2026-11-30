@@ -85,10 +85,6 @@ DEBIAN_FRONTEND=noninteractive dpkg-reconfigure --priority=low unattended-upgrad
 echo "updating db for plocate..."
 updatedb
 
-echo "setting up for Komodo Periphery..."
-curl -sSL --create-dirs -o ~/komodo/setup-periphery.py https://raw.githubusercontent.com/moghtech/komodo/main/scripts/setup-periphery.py
-echo 'Komodo Periphery script now in ./komodo. Run: python3 ~/komodo/setup-periphery.py --core-address="https://<core-address>" --connect-as="$(hostname)" --onboarding-key="O-..."'
-
 echo "setting up user for nginxui..."
 if ! id "nginxui" &>/dev/null; then
     useradd -r -s /bin/bash -m -G adm nginxui
