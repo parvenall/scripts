@@ -38,6 +38,7 @@ apt install -yq \
     acl \
     gnupg \
     lvm2 \
+    iptables-persistent \
     iproute2 \
     ipset \
     nmap \
