@@ -82,6 +82,7 @@ apt install -yq \
 apt -y autoremove
 
 echo "updating db for plocate..."
+sleep 1
 updatedb
 
 echo "setting up user for nginxui..."
