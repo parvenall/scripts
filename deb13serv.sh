@@ -61,7 +61,6 @@ apt install -yq \
     openssl \
     uuid-runtime \
     dnsutils \
-    ended-upgrades \
     apt-listchanges \
     git \
     firewalld
