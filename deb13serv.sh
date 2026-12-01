@@ -63,7 +63,8 @@ apt install -yq \
     dnsutils \
     apt-listchanges \
     git \
-    firewalld
+    firewalld \
+    kexec-tools
     
 #apt install -yq firmware-linux-nonfree
 
