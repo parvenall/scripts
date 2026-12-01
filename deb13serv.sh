@@ -105,7 +105,7 @@ echo 'firewalld & cockpit script now in ~/firewalld_cockpit_script. Run: ~/firew
 curl -fsSL webmin-setup-repo.sh https://raw.githubusercontent.com/webmin/webmin/master/webmin-setup-repo.sh
 chmod +x webmin-setup-repo.sh
 echo 'webmin repo setup'
-webmin-setup-repo.sh
+webmin-setup-repo.sh --stable
 echo 'webmin panel install'
 apt install webmin -y --install-recommends
 
