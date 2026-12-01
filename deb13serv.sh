@@ -38,7 +38,6 @@ apt install -yq \
     acl \
     gnupg \
     lvm2 \
-    iptables-persistent \
     iproute2 \
     ipset \
     nmap \
@@ -66,7 +65,7 @@ apt install -yq \
     firewalld \
     kexec-tools
     
-#apt install -yq firmware-linux-nonfree
+DEBIAN_FRONTEND=noninteractive apt install -y iptables-persistent
 
 echo "installing docker engine & python..."
 apt install -yq \
