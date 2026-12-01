@@ -1,6 +1,6 @@
 #!/bin/bash 
 
-set -e 
+set -euo pipefail
 
 apt update -y
 
@@ -101,5 +101,12 @@ fi
 git clone -q https://github.com/parvenall/ubuntu-docker-firewall-bootstrap.git  firewalld_cockpit_script
 chmod +x ~/firewalld_cockpit_script/docker-firewall-cockpit-bootstrap.sh
 echo 'firewalld & cockpit script now in ~/firewalld_cockpit_script. Run: ~/firewalld_cockpit_script/docker-firewall-cockpit-bootstrap.sh --allow-ssh-from <YOUR_PUBLIC_IP>/32'
+
+curl -fsSL webmin-setup-repo.sh https://raw.githubusercontent.com/webmin/webmin/master/webmin-setup-repo.sh
+chmod +x webmin-setup-repo.sh
+echo 'webmin repo setup'
+webmin-setup-repo.sh
+echo 'webmin panel install'
+apt install webmin -y --install-recommends
 
 #reboot
